@@ -1,2 +1,4 @@
-# vscodethemes
-Rust crate for fetching and parsing VS Code themes
+# vscthemes-rs
+
+Rust crate for fetching and parsing VS Code themes.
+License: GPL
